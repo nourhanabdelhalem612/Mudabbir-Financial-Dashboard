@@ -1256,13 +1256,13 @@ margin: 8px auto;
   font-weight: bold;
   z-index: 5;
 }
-.card-chip {
+.card-chip{
   width: 45px;
   height: 34px;
   background-color: rgba(255, 255, 255, 0.2);
   border-radius: 8px;
 }
-.card-number {
+.card-number{
   display: flex;
   justify-content: flex-start;
   align-items: center;
